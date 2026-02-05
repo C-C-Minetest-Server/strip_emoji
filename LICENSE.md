@@ -2,6 +2,8 @@
 
 ## License of code
 
+The full legel code of the licenses can be found at `COPYING.txt` (GPLv3) and `COPYING.LESSER.txt` (LGPLv3, the additional terms).
+
     Strip Emojies: Replace emojies in messages with GitHub Markdown plain texts
     Copyright (C) 2026  1F616EMO
 
